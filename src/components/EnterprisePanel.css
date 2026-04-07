@@ -1,0 +1,179 @@
+.enterprise-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  height: 100%;
+}
+
+.enterprise-panel.compact .panel-content {
+  padding: 12px;
+}
+
+.stats-grid-2x2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.charts-row-2col {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.chart-panel {
+  height: auto;
+}
+
+.chart-panel .panel-content {
+  padding: 10px;
+}
+
+/* 环形图容器 */
+.progress-ring-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5px 0;
+}
+
+.progress-center-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  z-index: 10;
+}
+
+.progress-value {
+  display: block;
+  font-size: 20px;
+  font-weight: 700;
+  color: #00ff88;
+  text-shadow: 0 0 15px rgba(0, 255, 136, 0.5);
+}
+
+.progress-label {
+  font-size: 10px;
+  color: var(--text-secondary);
+}
+
+/* 进度图例 */
+.progress-legend {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.progress-legend.compact {
+  gap: 8px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10px;
+  color: var(--text-secondary);
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.dot.green { background: #00ff88; }
+.dot.blue { background: #00c8ff; }
+.dot.red { background: #ef4444; }
+
+/* 分配比例条 */
+.distribution-bar {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.distribution-bar.compact .distribution-item {
+  gap: 8px;
+}
+
+.distribution-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.distribution-label {
+  width: 35px;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.distribution-track {
+  flex: 1;
+  height: 12px;
+  background: rgba(0, 200, 255, 0.1);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.distribution-fill {
+  height: 100%;
+  border-radius: 6px;
+  transition: width 1s ease-out;
+}
+
+.distribution-fill.school {
+  background: linear-gradient(90deg, #00c8ff, #00ff88);
+  box-shadow: 0 0 10px rgba(0, 200, 255, 0.4);
+}
+
+.distribution-fill.company {
+  background: linear-gradient(90deg, #ff9500, #ec4899);
+  box-shadow: 0 0 10px rgba(255, 149, 0, 0.4);
+}
+
+.distribution-value {
+  width: 40px;
+  text-align: right;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* 任务汇总 */
+.task-summary {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(0, 200, 255, 0.1);
+}
+
+.summary-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.summary-row .summary-label {
+  font-size: 10px;
+  color: var(--text-secondary);
+}
+
+.summary-row .summary-value {
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.summary-value.green {
+  color: #00ff88;
+}
+
+.summary-value.blue {
+  color: #00c8ff;
+}

@@ -1,0 +1,122 @@
+.school-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.school-panel.compact .panel-content {
+  padding: 12px;
+}
+
+.charts-row-2col {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.chart-panel {
+  height: auto;
+}
+
+.chart-panel .panel-content {
+  padding: 10px;
+}
+
+/* 教师指导统计 */
+.guidance-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 4px;
+}
+
+.guidance-stats.compact {
+  margin-top: 6px;
+}
+
+.guidance-stat {
+  text-align: center;
+}
+
+.guidance-value {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--accent-blue);
+}
+
+.guidance-label {
+  font-size: 9px;
+  color: var(--text-secondary);
+}
+
+/* 质量指标环形图 */
+.quality-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+.quality-indicators.compact {
+  gap: 40px;
+}
+
+.quality-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.quality-circle {
+  position: relative;
+  width: 100px;
+  height: 100px;
+}
+
+.quality-circle.small {
+  width: 80px;
+  height: 80px;
+}
+
+.quality-circle svg {
+  transform: rotate(-90deg);
+  width: 100%;
+  height: 100%;
+}
+
+.quality-bg {
+  fill: none;
+  stroke: rgba(0, 200, 255, 0.1);
+  stroke-width: 6;
+}
+
+.quality-progress {
+  fill: none;
+  stroke: #00c8ff;
+  stroke-width: 6;
+  stroke-linecap: round;
+  transition: stroke-dasharray 1.5s ease-out;
+}
+
+.quality-progress.green {
+  stroke: #00ff88;
+}
+
+.quality-value {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.quality-circle.small .quality-value {
+  font-size: 15px;
+}
+
+.quality-label {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
